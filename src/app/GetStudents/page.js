@@ -29,7 +29,7 @@ const GetStudents = () => {
     <div className='btn_container'>
       <button className='btn_getstd' onClick={handleClick} >GetStudents</button>
     </div>
-    
+      
     </>
     
   )

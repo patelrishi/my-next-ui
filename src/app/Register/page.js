@@ -11,7 +11,6 @@ import { useState } from "react";
         const {name, value} =e.target;
         setData({...data , [name]: value})
     }
-       console.log(data)
 
     const handleClick = async() => {
         const dataObj = {
@@ -26,9 +25,9 @@ import { useState } from "react";
             const result = await res.json()
             const {acknowledged, insertedId}= result;
             if(acknowledged && insertedId){
-                alert('success')
+                alert('successfully Register')
             } else{
-                alert('failed')
+                alert('Registration failed')
             }
 
         } catch(err){
