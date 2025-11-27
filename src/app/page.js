@@ -1,9 +1,10 @@
-import NavBar from './Navbar/page'
+import NavBar from "./Navbar/NavBar";
 
 export default function Home() {
   return (
-    <div>
+    <main>
       <NavBar />
-    </div>
+      <p>welCome This Is The Home Page</p>
+    </main>
   );
 }

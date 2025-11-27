@@ -1,8 +1,9 @@
 "use client"
 import React from 'react';
 import "./Register.css";
-import NavBar from '../Navbar/page';
+import NavBar from '../Navbar/NavBar';
 import { useState } from "react";
+import { Ajax } from '../Services/Ajax';
 
  const Register = ()=>{
     const [data, setData] =useState({})
@@ -17,13 +18,10 @@ import { useState } from "react";
             'data':data
         }
         try{
-            const res =  await fetch("https://my-server-4kvq.vercel.app/std/student",{
-                method:"post",
-                headers:{'content-type':'application/json'},
-                body:JSON.stringify(dataObj)
-            })
-            const result = await res.json()
-            const {acknowledged, insertedId}= result;
+            
+            const res = await Ajax.sendPostReq('/std/student',dataObj)
+            
+            const {acknowledged, insertedId}= res?.data;
             if(acknowledged && insertedId){
                 alert('successfully Register')
             } else{
@@ -65,3 +63,9 @@ import { useState } from "react";
 }
 
 export default Register;
+
+
+// const res =  await fetch("http://localhost:3030/std/student",{  //https://my-server-4kvq.vercel.app
+//                 method:"post",
+//                 headers:{'content-type':'application/json'},
+//                 body:JSON.stringify(dataObj)})

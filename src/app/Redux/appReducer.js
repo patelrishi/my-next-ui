@@ -7,7 +7,7 @@ export const appReducer = (state=init, action)=>{
             return {
                 ...state, 
                 ...action.payload
-        };
+        }
         default:
             return state;
     }

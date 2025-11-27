@@ -1,4 +1,5 @@
-"use client"
+ "use client";
+ 
 import "./globals.css";
 import Layoutwraper from "@/layoutwraper";
 import { Provider } from "react-redux";

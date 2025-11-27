@@ -1,7 +1,7 @@
 
 export const init ={
-    isLogIn: typeof window !== "undefined" ? sessionStorage.user : false,
-    user: ''
+    isLogIn: false,  //typeof window !== "undefined" ? sessionStorage.user : false,
+    user: '',
 }
       
      
